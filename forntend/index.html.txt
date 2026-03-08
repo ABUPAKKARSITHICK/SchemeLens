@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SchemeLens</title>
+</head>
+
+<body>
+
+<h1>SchemeLens</h1>
+
+<label>Select Occupation:</label>
+
+<select>
+<option>Student</option>
+<option>Farmer</option>
+<option>Entrepreneur</option>
+</select>
+
+<br><br>
+
+<button>Find Scheme</button>
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+scheme_name,occupation,benefit
+PM Kisan,Farmer,Financial support for farmers
+Startup India,Entrepreneur,Funding for startups
+National Scholarship,Student,Education support
+Women Skill Scheme,Women,Skill training
